@@ -23,6 +23,9 @@ A small office requires a shared local directory (`C:\Lab_Shared`) on a Windows 
 2. Created standard user accounts (`LabUser1` for authorized team testing; `LabUser2` for unauthorized user testing).
 3. Created a custom local security group named **`Lab_Team`** and assigned `LabUser1` as a member.
 
+   <img width="666" height="654" alt="image" src="https://github.com/user-attachments/assets/516c226f-c747-4947-9b95-0429b645a19b" />
+
+
 ### B. NTFS Folder & Least-Privilege Configuration
 1. Created the target directory at `C:\Lab_Shared`.
 2. Opened **Properties > Security > Advanced** and disabled permission inheritance (converting inherited permissions into explicit entries) to prevent unintended broad user access.
