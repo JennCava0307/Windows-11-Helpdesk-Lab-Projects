@@ -32,6 +32,9 @@ A small office requires a shared local directory (`C:\Lab_Shared`) on a Windows 
 3. Removed broad standard user permissions while preserving `SYSTEM` and `Administrators`.
 4. Added the **`Lab_Team`** security group with explicit **Modify** permissions (allowing Read, Write, Read & execute, and file modification without granting Full Control/ownership changes).
 
+   <img width="659" height="655" alt="image" src="https://github.com/user-attachments/assets/7b526afb-067e-4128-9bbf-aaad0d17cd2e" />
+
+
 ---
 
 ## 4. Verification & Testing Results
