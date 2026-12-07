@@ -45,6 +45,8 @@ A small office requires a shared local directory (`C:\Lab_Shared`) on a Windows 
 | **Unauthorized Access Test** | `LabUser2` | None (Standard User) | Blocked from opening/modifying `C:\Lab_Shared` | **Pass** — Access denied as expected |
 | **Permission Audit** | `LabUser2` | None | Confirmed restricted permissions via **Effective Access** tab | **Pass** — Verified least-privilege enforcement |
 
+<img width="659" height="654" alt="image" src="https://github.com/user-attachments/assets/16a5e6f4-5ca6-44c5-9f34-4c52ae484593" />
+
 ---
 
 ## 5. Key Takeaways & Troubleshooting Notes
