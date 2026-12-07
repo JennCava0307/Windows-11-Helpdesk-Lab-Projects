@@ -53,3 +53,6 @@ A small office requires a shared local directory (`C:\Lab_Shared`) on a Windows 
 * **Group-Based Administration:** Assigning NTFS permissions to `Lab_Team` rather than individual user accounts simplifies future onboarding and offboarding.
 * **Least Privilege:** Granting **Modify** instead of **Full Control** allows team members to collaborate on files without altering folder permissions or taking ownership.
 * **Diagnostic Tools:** Verified local search scope (**Locations**) when resolving group names and used **Effective Access** to audit permissions cleanly.
+
+  <img width="663" height="656" alt="image" src="https://github.com/user-attachments/assets/55d1c3d7-879d-41b2-b2a6-d2bdcce49785" />
+
